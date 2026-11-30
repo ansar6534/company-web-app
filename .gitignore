@@ -1,0 +1,15 @@
+node_modules/
+frontend/node_modules/
+build/
+frontend/build/
+.env
+.env.*
+.variables.env
+.variables.env.*
+*.zip
+npm-debug.log*
+.DS_Store
+.idea
+notes.md
+data/admins.json
+public/uploads/admin/
